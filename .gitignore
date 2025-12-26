@@ -149,4 +149,5 @@ ui_*.py
 # Temporary files
 *.tmp
 *.bak
-*.backup
+*.backupoutput/
+*.zip
